@@ -15,6 +15,9 @@ These following trade off parameters are for the Connector to Connector Interfac
 Originally, Temperature Resistance and Material were included. We felt that these were related to each other, and that type of material we choose deserves its own trade study. 
 
 # Trade Table Calculations
+
+After doing some research, on the different types of connector to connector interfaces, we scored them out of 5. A 5 denotes that this connector to connector interface performs well in the category while a 1 means this it performs poorly. The higher the total score, the more desirable the connector is.
+
 | Rel. Weight    | 3    | 0        | 1          | 2       | 2          | 1        | 3          | 2         |       |
 |----------------|------|----------|------------|---------|------------|----------|------------|-----------|-------|
 | Mechanism type | Cost | Temp res | Complexity | Leakage | Durability | Material | Ergonomics | Tolerance | Total |
@@ -22,6 +25,8 @@ Originally, Temperature Resistance and Material were included. We felt that thes
 | Lever          | 5/5  | 3/5      | 4/5        | 2/5     | 2/5        | 5/5      | 5/5        | 2/5       | 72.9% |
 | Latching       | 4/5  | 3/5      | 5/5        | 4/5     | 2/5        | 5/5      | 2/5        | 4/5       | 68.6% |
 | Bayonet        | 1/5  | 1/5      | 0/5        | 5/5     | 0/5        | 5/5      | 1/5        | 0/5       | 30.0% |
+
+
 
 # Types of Connector to Connector Interfaces
 We decided to research 4 types of Connector to Connector Interfaces based on a [Florida State University](https://web1.eng.famu.fsu.edu/me/senior_design/2022/team513/files/SDT513210917EvidenceManual-1.pdf) research paper. These are Latch Sealing, Lever Lock, Bayonet, and Twist and Lock.
