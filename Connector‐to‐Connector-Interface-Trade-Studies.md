@@ -73,7 +73,7 @@ Cryogenic bayonets are essentially way to vacuum insulate the contents of a pipe
 [[https://github.com/IEEE-Robotics-Club/NASA-Minds-2024/blob/main/wiki-images/Bayonet.png|alt=Bayonet]]
 
 ### Cost
-> $1000 according to CryoWorks’ website
+$1000 according to CryoWorks’ website
 
 ### Complexity
 Cryogenic bayonet connectors are mechanically very simple, requiring few moving parts.
