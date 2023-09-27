@@ -1,4 +1,4 @@
-# Connector to Connector Interface Design Trade Offs
+# Trade-off Parameters
 
 These following trade off parameters are for the Connector to Connector Interface. They have an associated weight as well, which we decided at the 9/22/23 meeting and refined at the 9/26/23 meeting. Since this is an ongoing process it may change further. The official documents can be accessed through the Microsoft Teams Channel under Files->Trade Studies.
 
