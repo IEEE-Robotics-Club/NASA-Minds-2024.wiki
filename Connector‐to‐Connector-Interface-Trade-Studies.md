@@ -16,7 +16,7 @@ Originally, Temperature Resistance and Material were included. We felt that thes
 
 # Trade Table Calculations
 
-After doing some research, on the different types of connector to connector interfaces, we scored them out of 5. A 5 denotes that this connector to connector interface performs well in the category while a 1 means this it performs poorly. The higher the total score, the more desirable the connector is.
+After doing some research, on the different types of connector to connector interfaces, we scored them out of 5. A 5 denotes that this connector to connector interface performs well in the category while a 1 means this it performs poorly. The higher the total score, the better that particular connector performs across all categories.  
 
 | Rel. Weight    | 3    | 0        | 1          | 2       | 2          | 1        | 3          | 2         |       |
 |----------------|------|----------|------------|---------|------------|----------|------------|-----------|-------|
@@ -25,7 +25,6 @@ After doing some research, on the different types of connector to connector inte
 | Lever          | 5/5  | 3/5      | 4/5        | 2/5     | 2/5        | 5/5      | 5/5        | 2/5       | 72.9% |
 | Latching       | 4/5  | 3/5      | 5/5        | 4/5     | 2/5        | 5/5      | 2/5        | 4/5       | 68.6% |
 | Bayonet        | 1/5  | 1/5      | 0/5        | 5/5     | 0/5        | 5/5      | 1/5        | 0/5       | 30.0% |
-
 
 
 # Types of Connector to Connector Interfaces
