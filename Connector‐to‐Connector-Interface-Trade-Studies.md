@@ -8,7 +8,6 @@ These following trade off parameters are for the Connector to Connector Interfac
 | Complexity    | 1          |
 | Leakage       | 2          |
 | Durability    | 2          |
-| Material      | 1          |
 | Ergonomics    | 3          |
 | Tolerance     | 2          |
 
@@ -18,14 +17,13 @@ Originally, Temperature Resistance and Material were included. We felt that thes
 
 After doing some research, on the different types of connector to connector interfaces, we scored them out of 5. A 5 denotes that this connector to connector interface performs well in the category while a 1 means this it performs poorly. The higher the total score, the better that particular connector performs across all categories.  
 
-| Rel. Weight    | 3    | 0        | 1          | 2       | 2          | 1        | 3          | 2         |       |
-|----------------|------|----------|------------|---------|------------|----------|------------|-----------|-------|
-| Mechanism type | Cost | Temp res | Complexity | Leakage | Durability | Material | Ergonomics | Tolerance | Total |
-| Twist & lock   | 2/5  | 3/5      | 3/5        | 4/5     | 5/5        | 5/5      | 5/5        | 3/5       | 75.0% |
-| Lever          | 5/5  | 3/5      | 4/5        | 2/5     | 2/5        | 5/5      | 5/5        | 2/5       | 72.9% |
-| Latching       | 4/5  | 3/5      | 5/5        | 4/5     | 2/5        | 5/5      | 2/5        | 4/5       | 68.6% |
-| Bayonet        | 1/5  | 1/5      | 0/5        | 5/5     | 0/5        | 5/5      | 1/5        | 0/5       | 30.0% |
-
+| Rel. Weight    | 3    | 1          | 2       | 2          | 3          | 2         |       |
+|----------------|------|------------|---------|------------|------------|-----------|-------|
+| Mechanism type | Cost | Complexity | Leakage | Durability | Ergonomics | Tolerance | Total |
+| Twist & lock   | 2/5  | 3/5        | 4/5     | 5/5        | 5/5        | 3/5       | 73.1% |
+| Lever          | 5/5  | 4/5        | 2/5     | 2/5        | 5/5        | 2/5       | 70.8% |
+| Latching       | 4/5  | 5/5        | 4/5     | 2/5        | 2/5        | 4/5       | 66.2% |
+| Bayonet        | 1/5  | 0/5        | 5/5     | 0/5        | 1/5        | 0/5       | 24.6% |
 
 # Types of Connector to Connector Interfaces
 We decided to research 4 types of Connector to Connector Interfaces based on a [Florida State University](https://web1.eng.famu.fsu.edu/me/senior_design/2022/team513/files/SDT513210917EvidenceManual-1.pdf) research paper. These are Latch Sealing, Lever Lock, Bayonet, and Twist and Lock.
