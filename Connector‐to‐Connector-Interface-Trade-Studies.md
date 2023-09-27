@@ -14,7 +14,7 @@ These following trade off parameters are for the Connector to Connector Interfac
 Originally, Temperature Resistance and Material were included. We felt that these were related to each other, and that type of material we choose deserves its own trade study. 
 
 # Types of Connector to Connector Interfaces
-We decided to research 4 types of Connector to Connector Interfaces based on a [Florida State University](https://web1.eng.famu.fsu.edu/me/senior_design/2022/team513/files/SDT513210917EvidenceManual-1.pdf) research paper.
+We decided to research 4 types of Connector to Connector Interfaces based on a [Florida State University](https://web1.eng.famu.fsu.edu/me/senior_design/2022/team513/files/SDT513210917EvidenceManual-1.pdf) research paper. These are Latch Sealing, Lever Lock, Bayonet, and Twist and Lock.
 
 ## Latch Sealing
 Latch Sealing uses a stainless-steel circular centering ring piece with an 0-ring made of viton or other material and has an outer circular ring with a latch that locks the two ends together with the centering ring and gasket between allowing for sealing. Material apart from o-ring would be stainless steel and consistent throughout to maintain commonality for change due to environment.
