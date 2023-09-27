@@ -13,6 +13,7 @@ These following trade off parameters are for the Connector to Connector Interfac
 
 Originally, Temperature Resistance and Material were included. We felt that these were related to each other, and that type of material we choose deserves its own trade study. 
 
+# Types of Connector to Connector Interfaces
 We decided to research 4 types of Connector to Connector Interfaces based on a [Florida State University](https://web1.eng.famu.fsu.edu/me/senior_design/2022/team513/files/SDT513210917EvidenceManual-1.pdf) research paper.
 
 ## Latch Sealing
