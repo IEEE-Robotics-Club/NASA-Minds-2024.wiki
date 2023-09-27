@@ -124,3 +124,12 @@ It is a single action, so there is high lifecycle count.
 This Dry Disconnect Coupling can be pushed and twisted easily.  
 
 ### Tolerance
+
+# Trade Table Calculations
+| Rel. Weight    |      | 3    | 0        | 1          | 2       | 2          | 1        | 3          | 2         |       |             |
+|----------------|------|------|----------|------------|---------|------------|----------|------------|-----------|-------|-------------|
+| Mechanism type | Link | Cost | Temp res | Complexity | leakage | durability | Material | Ergonomics | Tolerance | Total | Description |
+| Twist & lock   |      | 2/5  | 3/5      | 3/5        | 4/5     | 5/5        | 5/5      | 5/5        | 3/5       | 75.0% |             |
+| Lever          |      | 5/5  | 3/5      | 4/5        | 2/5     | 2/5        | 5/5      | 5/5        | 2/5       | 72.9% |             |
+| Latching       |      | 4/5  | 3/5      | 5/5        | 4/5     | 2/5        | 5/5      | 2/5        | 4/5       | 68.6% |             |
+| Bayonet        |      | 1/5  | 1/5      | 0/5        | 5/5     | 0/5        | 5/5      | 1/5        | 0/5       | 30.0% |             |
