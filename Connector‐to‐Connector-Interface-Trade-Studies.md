@@ -5,18 +5,19 @@ These following trade off parameters are for the Connector to Connector Interfac
 | **Parameter** | **Weight** |
 |---------------|------------|
 | Cost          | 3          |
-| Complexity    | 2          |
-| Ergonomics    | 3          |
+| Complexity    | 1          |
+| Leakage       | 2          |
 | Durability    | 2          |
-| Complexity    | 2          |
-| Tolerance     | 1          |
+| Material      | 1          |
+| Ergonomics    | 3          |
+| Tolerance     | 2          |
 
 Originally, Temperature Resistance and Material were included. We felt that these were related to each other, and that type of material we choose deserves its own trade study. 
 
 # Trade Table Calculations
 | Rel. Weight    | 3    | 0        | 1          | 2       | 2          | 1        | 3          | 2         |       |
 |----------------|------|----------|------------|---------|------------|----------|------------|-----------|-------|
-| Mechanism type | Cost | Temp res | Complexity | leakage | durability | Material | Ergonomics | Tolerance | Total |
+| Mechanism type | Cost | Temp res | Complexity | Leakage | Durability | Material | Ergonomics | Tolerance | Total |
 | Twist & lock   | 2/5  | 3/5      | 3/5        | 4/5     | 5/5        | 5/5      | 5/5        | 3/5       | 75.0% |
 | Lever          | 5/5  | 3/5      | 4/5        | 2/5     | 2/5        | 5/5      | 5/5        | 2/5       | 72.9% |
 | Latching       | 4/5  | 3/5      | 5/5        | 4/5     | 2/5        | 5/5      | 2/5        | 4/5       | 68.6% |
