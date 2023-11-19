@@ -5,11 +5,11 @@ These following trade off parameters are for the Connector to Connector Interfac
 | **Parameter** | **Weight** |
 |---------------|------------|
 | Cost          | 3          |
-| Complexity    | 1          |
+| Ergonomics    | 3          |
 | Leakage       | 2          |
 | Durability    | 2          |
-| Ergonomics    | 3          |
 | Tolerance     | 2          |
+| Complexity    | 1          |
 
 Originally, Temperature Resistance and Material were included. We felt that these were related to each other, and that type of material we choose deserves its own trade study. 
 
