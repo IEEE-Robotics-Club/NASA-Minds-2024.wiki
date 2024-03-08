@@ -6,7 +6,9 @@ Ergonomics is one of the highest rated parameters in the trade study. Since it's
 
 ### Ergonomics Test-Bench Materials
 -3 Subjects
+
 -3 Ergonomic Housing Iterations
+
 -Box of Nitrile Gloves
 
 We will test the Ergonomics of the Smart Cryogenic Connector by using 3 Subjects with varying hand sizes using several layers of Nitrile gloves. Each subject will rate the ease of operation from 1-5. 1 Being very difficult to open, while 5 being easy to open. 
@@ -18,19 +20,27 @@ Debris Ejection is one of the key features of the Smart Cryogenic Connector, as 
 
 ### Debris Ejection Test-Bench Materials
 -Pressurization equipment
+
 -Pressurization Measurement Device
+
 -Debris Media
+
 -Cryogenic Connector
+
 -Collection Container
 
-We will quantitatively test the Debris Ejection through placing a known mass of debris media inside the coupling, pressurizing the Cryogenic Connector with a known amount of pressure, and releasing the pressure valve. The debris will be expelled into a collection container, which can be collected and measured against the initial mass of the debris. This will let us see the effectiveness of the Debris Ejection System for our Cryogenic Connector. 
+We will quantitatively test the Debris Ejection through placing a known mass of debris media inside the coupling, pressurizing the Cryogenic Connector with a known amount of pressure, and releasing the pressure valve. The debris will be expelled into a collection container, which can be collected and measured against the initial mass of the debris. This will let us see the effectiveness of the Debris Ejection System for our Cryogenic Connector. We will use the onboard pressure sensor to collect the pressure data across a debris discharge.  
 
 ## Leakage Test
-Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with water 
+Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. The results from this test can be used to calculate and verify the Vaporization Strength of the Debris Ejection System. 
 
 ### Leakage Test-Bench Materials
--Pressurization equipment
+-Water Pressurization equipment
+
 -Pressurization Measurement Device
--Debris Media
+
 -Cryogenic Connector
+
 -Collection Container
+
+Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. We will then measure amount of water that has leaked in the collection container. 
