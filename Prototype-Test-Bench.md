@@ -28,6 +28,8 @@ Debris Ejection is one of the key features of the Smart Cryogenic Connector, as 
 
 -Cryogenic Connector
 
+-Hose 
+
 -Collection Container
 
 We will quantitatively test the Debris Ejection through placing a known mass of debris media inside the coupling, pressurizing the Cryogenic Connector with a known amount of pressure, and releasing the pressure valve. The debris will be expelled into a collection container, which can be collected and measured against the initial mass of the debris. This will let us see the effectiveness of the Debris Ejection System for our Cryogenic Connector. We will use the onboard pressure sensor to collect the pressure data across a debris discharge.  
@@ -42,6 +44,8 @@ Leakage is another key feature that can also be quantitatively tested. We will l
 -Water Pressurization equipment
 
 -Pressurization Measurement Device
+
+-Hose
 
 -Cryogenic Connector
 
