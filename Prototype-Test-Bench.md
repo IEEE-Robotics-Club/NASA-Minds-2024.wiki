@@ -5,7 +5,9 @@ This page is the documentation for the Test Bench, to test our Smart Cryogenic C
 Ergonomics is one of the highest rated parameters in the trade study. Since it's likely that personnel might be operating the Smart Cryogenic Connector while wearing bulky gloves, we must test the ability to easily connect and disconnect the Cryogenic Connector with gloves that restrict movement. To that end, we will be testing the connect and disconnect feature of the Smart Cryogenic Connector with several different hand sizes and outer ergonomic shells. Since we do not have the funds to quantitatively compare this design to off the shelf Cryogenic Connectors, we will only be doing a qualitative analysis on the Ergonomics across different hand sizes.
 
 ### Ergonomics Test-Bench Materials
-Test Bench Requirements: 3 Subjects, 3 Ergonomic Models, Nitrile Gloves
+3 Subjects
+3 Ergonomic Housing Iterations
+Box of Nitrile Gloves
 
 We will test the Ergonomics of the Smart Cryogenic Connector by using 3 Subjects with varying hand sizes using several layers of Nitrile gloves. Each subject will rate the ease of operation from 1-5. 1 Being very difficult to open, while 5 being easy to open. 
 
