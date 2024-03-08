@@ -53,6 +53,5 @@ We will load the Cryogenic Connector with pressurized water, and perform an acti
 ### Static Leakage Test
 We will load the Cryogenic connector with pressurized air, and leave the connector sealed, while monitoring the pressure. This pressure over time graph will allow us to gain insight on the static leakage of the connector over time. 
 
-
 ###  Leakage Test Results
 Results of the Leakage Test will go here. 
