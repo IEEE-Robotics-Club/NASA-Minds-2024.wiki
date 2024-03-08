@@ -36,7 +36,7 @@ We will quantitatively test the Debris Ejection through placing a known mass of 
 Results of the  Debris Ejection Test will go here. 
 
 ## Leakage Test
-Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. The results from this test can be used to calculate and verify the Vaporization Strength of the Debris Ejection System. 
+Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. The results from this test can be used to calculate and verify the Vaporization Strength of the Debris Ejection System. We will also use this test bench to test the static leakage of the connector. 
 
 ### Leakage Test-Bench Materials
 -Water Pressurization equipment
@@ -47,7 +47,11 @@ Leakage is another key feature that can also be quantitatively tested. We will l
 
 -Collection Container
 
-Leakage is another key feature that can also be quantitatively tested. We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. We will then measure amount of water that has leaked in the collection container. 
+### Water Leakage Test
+We will load the Cryogenic Connector with pressurized water, and perform an active connect and disconnect. We will then measure amount of water that has leaked in the collection container. 
+
+### Static Leakage Test
+We will load the Cryogenic connector with pressurized air, and leave the connector sealed, while monitoring the pressure. This pressure over time graph will allow us to gain insight on the static leakage of the connector over time. 
 
 
 ###  Leakage Test Results
